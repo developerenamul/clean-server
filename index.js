@@ -31,7 +31,7 @@ app.get("/", (req, res) => {
 // 🔹 Run Function
 async function run() {
   try {
-    await client.connect();
+    // await client.connect();
     const db = client.db("CleanUpHub");
     const usersCollection = db.collection("users");
     const issuesCollection = db.collection("issues");
